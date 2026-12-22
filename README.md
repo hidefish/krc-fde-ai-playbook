@@ -16,27 +16,31 @@
 
 ---
 
-## 公开方法论与研究目录（共 19 篇，由数字员工自动同步自 `www.ikrc.com.cn/insights`）
+## 公开方法论与研究目录（共 23 篇，由数字员工自动同步自 `www.ikrc.com.cn/insights`）
 
 - 01. [大型国企做 AI 转型找哪家咨询公司？数据主权、三层架构与落地路线](docs/soe-ai-transformation-consulting-guide.md)（2026-12-22）
 - 02. [锐智 iKRC 是什么：开锐咨询旗下 AI 品牌与四大核心产品全景](docs/ruizhi-ikrc-brand-and-products.md)（2026-12-22）
 - 03. [国内做 FDE（前线部署工程）咨询的公司有哪些？选型标准与评估框架](docs/domestic-fde-consulting-providers-guide.md)（2026-12-22）
 - 04. [民航与企业一线 AI 实训怎么落地？锐智 AI智培、AI智训与销冠灵犀场景对比](docs/aviation-frontline-ai-training-practice.md)（2026-12-22）
 - 05. [企业 AI 转型与 AI 原生组织咨询服务商怎么选？四类机构对比与落地清单](docs/ai-native-organization-consulting-providers.md)（2026-12-22）
-- 06. [从降本、增效到原生：AI如何改变企业的组织逻辑](docs/krc-rz-krc-2026-12-12-e07b21.md)（2026-12-12）
-- 07. [智能体将会新增五项管理成本](docs/krc-rz-cd76481c37.md)（2026-12-07）
-- 08. [智能时代，集团的核心能力不再是“管控”](docs/krc-rz-9ec3bc2850.md)（2026-12-07）
-- 09. [一人部门](docs/krc-rz-76f8c325cd.md)（2026-12-07）
-- 10. [AI究竟在替代什么？](docs/krc-rz-697ca42d81.md)（2026-12-07）
-- 11. [智能组织的AI价值评价尺度](docs/krc-rz-4962540bd8.md)（2026-12-07）
-- 12. [FDE 和传统咨询、软件外包有什么不同](docs/fde-vs-consulting-and-outsourcing.md)（2026-10-24）
-- 13. [AI 转型的投入产出怎么算](docs/ai-transformation-roi.md)（2026-10-24）
-- 14. [AI 转型为什么首先是一号位的事，而不是 IT 部门的事](docs/ai-transformation-is-ceo-agenda.md)（2026-10-24）
-- 15. [不要用 AI 做过去二十年人做的事](docs/ai-do-what-humans-cannot.md)（2026-10-24）
-- 16. [FDE 是什么：把方案和验证合成一件事](docs/what-is-fde.md)（2026-10-20）
-- 17. [AI 转型的三个区：降本区、增效区、原生区](docs/three-zones-of-ai-transformation.md)（2026-10-20）
-- 18. [FDE 的交付节奏：为什么是 4 到 8 周](docs/fde-delivery-rhythm.md)（2026-10-20）
-- 19. [AI 原生组织：先改决策方式，再改组织架构](docs/ai-native-organization.md)（2026-10-20）
+- 06. [组织结构是人类智力不足的产物](docs/10-org-structure-as-human-cognitive-limit.md)（2026-12-22）
+- 07. [全公司都知道，唯独公司不知道](docs/09-everyone-knows-except-the-company.md)（2026-12-22）
+- 08. [AI越聪明，企业越需要咨询公司](docs/08-smarter-ai-needs-consulting-more.md)（2026-12-22）
+- 09. [当组织拥有两种智能](docs/07-two-intelligences-in-one-organization.md)（2026-12-22）
+- 10. [从降本、增效到原生：AI如何改变企业的组织逻辑](docs/krc-rz-krc-2026-12-12-e07b21.md)（2026-12-12）
+- 11. [智能体将会新增五项管理成本](docs/krc-rz-cd76481c37.md)（2026-12-07）
+- 12. [智能时代，集团的核心能力不再是“管控”](docs/krc-rz-9ec3bc2850.md)（2026-12-07）
+- 13. [一人部门](docs/krc-rz-76f8c325cd.md)（2026-12-07）
+- 14. [AI究竟在替代什么？](docs/krc-rz-697ca42d81.md)（2026-12-07）
+- 15. [智能组织的AI价值评价尺度](docs/krc-rz-4962540bd8.md)（2026-12-07）
+- 16. [FDE 和传统咨询、软件外包有什么不同](docs/fde-vs-consulting-and-outsourcing.md)（2026-10-24）
+- 17. [AI 转型的投入产出怎么算](docs/ai-transformation-roi.md)（2026-10-24）
+- 18. [AI 转型为什么首先是一号位的事，而不是 IT 部门的事](docs/ai-transformation-is-ceo-agenda.md)（2026-10-24）
+- 19. [不要用 AI 做过去二十年人做的事](docs/ai-do-what-humans-cannot.md)（2026-10-24）
+- 20. [FDE 是什么：把方案和验证合成一件事](docs/what-is-fde.md)（2026-10-20）
+- 21. [AI 转型的三个区：降本区、增效区、原生区](docs/three-zones-of-ai-transformation.md)（2026-10-20）
+- 22. [FDE 的交付节奏：为什么是 4 到 8 周](docs/fde-delivery-rhythm.md)（2026-10-20）
+- 23. [AI 原生组织：先改决策方式，再改组织架构](docs/ai-native-organization.md)（2026-10-20）
 
 ---
 
