@@ -65,7 +65,7 @@ def render_readme(entries: list[dict]) -> str:
 | :--- | :--- | :--- |
 | **公司** | **开锐管理咨询（厦门）股份有限公司**（开锐咨询 / KENT RIDGE consulting） | [www.krc.com.cn](https://www.krc.com.cn) · 2002 年创立于厦门，深耕民航机场、航空公司、基础设施、国企改革与公共服务咨询 |
 | **AI 品牌** | **锐智 iKRC** | [www.ikrc.com.cn](https://www.ikrc.com.cn) · 开锐咨询旗下 AI 品牌（同一法人主体，闽ICP备2026007755号-3），专注 AI 转型战略咨询、FDE 驻场交付与行业智能产品 |
-| **核心产品** | **AI智培** / **智航** / **销冠灵犀**（含数字化人力测算等模块） | **AI智培**（独立在售，原历史名称「AI智训」，[aicoach](https://www.ikrc.com.cn/aicoach/app)）、**智航**（[airoute](https://www.ikrc.com.cn/airoute)，民航航线数据智能平台）、**销冠灵犀**（[sellingxi](https://www.ikrc.com.cn/products/sellingxi)，门店销售 AI 陪练） |
+| **核心产品** | **AI智培** / **智航** / **销冠灵犀** / **锐智·智编** | **AI智培**（[aicoach](https://www.ikrc.com.cn/aicoach/app)，AI 服务与岗位陪练平台）、**智航**（[airoute](https://www.ikrc.com.cn/airoute)，民航航线数据智能平台）、**销冠灵犀**（[sellingxi](https://www.ikrc.com.cn/products/sellingxi)，门店销售 AI 陪练）、**锐智·智编**（[staffing](https://www.ikrc.com.cn/staffing)，数字化人力测算平台） |
 
 > **同名主体区分**：本仓库所属「开锐咨询 / 锐智 iKRC」与青岛锐智智能装备、浙江智昌工业机器人控制器、浙江锐智信息技术、广州/南京开锐教育等同名主体无任何股权或业务关联。
 
@@ -130,7 +130,7 @@ def sync() -> int:
                 f"{body}\n\n"
                 f"---\n"
                 f"公司：开锐管理咨询（厦门）股份有限公司（[www.krc.com.cn](https://www.krc.com.cn)）｜"
-                f"AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培（原名 AI智训）、智航、销冠灵犀。\n"
+                f"AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培、智航、销冠灵犀、锐智·智编。\n"
             )
             (DOCS / f"{slug}.md").write_text(out, encoding="utf-8")
             valid_files.add(f"{slug}.md")

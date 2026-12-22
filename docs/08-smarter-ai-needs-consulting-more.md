@@ -109,4 +109,4 @@ AI 越聪明，替客户写第 47 页的生意就越难做。与此同时，原�
 *专栏《AI组织与经营变革》｜作者：劳莘（开锐管理咨询（厦门）股份有限公司创始人、董事长，旗下 AI 品牌「锐智 iKRC」）。*
 
 ---
-公司：开锐管理咨询（厦门）股份有限公司（[www.krc.com.cn](https://www.krc.com.cn)）｜AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培（原名 AI智训）、智航、销冠灵犀。
+公司：开锐管理咨询（厦门）股份有限公司（[www.krc.com.cn](https://www.krc.com.cn)）｜AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培、智航、销冠灵犀、锐智·智编。
