@@ -6,7 +6,7 @@
 
 过去必须拆开来做的哪些决定，今天终于可以放在一起做了？
 
-![主题封面](/images/insights/10-org-structure-as-human-cognitive-limit/01-主题封面.png)
+![主题封面](https://www.ikrc.com.cn/images/insights/10-org-structure-as-human-cognitive-limit/01-%E4%B8%BB%E9%A2%98%E5%B0%81%E9%9D%A2.png)
 
 *主题封面*
 
@@ -90,7 +90,7 @@
 
 假如第二位买家只是在询价呢？如果不成交就没有额外收益，其他条件相同，成交概率得超过三分之二，才值得为这个机会多花 1 万元。此刻最值钱的动作，也许是请他在今晚排产以前确认订单。
 
-![成交概率与预期增量贡献（示例测算）](/images/insights/10-org-structure-as-human-cognitive-limit/02-整批提前与分批交付的临界点.png)
+![成交概率与预期增量贡献（示例测算）](https://www.ikrc.com.cn/images/insights/10-org-structure-as-human-cognitive-limit/02-%E6%95%B4%E6%89%B9%E6%8F%90%E5%89%8D%E4%B8%8E%E5%88%86%E6%89%B9%E4%BA%A4%E4%BB%98%E7%9A%84%E4%B8%B4%E7%95%8C%E7%82%B9.png)
 
 *成交概率与预期增量贡献（示例测算）*
 
@@ -106,7 +106,7 @@
 
 如果在同样的订单条件下，交付可靠性和净贡献经得起检验，原来每单必经的协调会就可以取消。生产主管和财务经理仍在，少掉的是他们之间的一层日常协调。
 
-![从部门分工到经营目标](/images/insights/10-org-structure-as-human-cognitive-limit/03-从部门分工到经营目标.png)
+![从部门分工到经营目标](https://www.ikrc.com.cn/images/insights/10-org-structure-as-human-cognitive-limit/03-%E4%BB%8E%E9%83%A8%E9%97%A8%E5%88%86%E5%B7%A5%E5%88%B0%E7%BB%8F%E8%90%A5%E7%9B%AE%E6%A0%87.png)
 
 *从部门分工到经营目标*
 
@@ -123,4 +123,4 @@
 *专栏《AI组织与经营变革》｜作者：劳莘（开锐管理咨询（厦门）股份有限公司创始人、董事长，旗下 AI 品牌「锐智 iKRC」）。*
 
 ---
-公司：开锐管理咨询（厦门）股份有限公司（www.krc.com.cn）｜AI 品牌：锐智 iKRC（www.ikrc.com.cn）｜核心产品：AI智培、AI智训、智航、销冠灵犀。
+公司：开锐管理咨询（厦门）股份有限公司（[www.krc.com.cn](https://www.krc.com.cn)）｜AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培（原名 AI智训）、智航、销冠灵犀。

@@ -78,7 +78,7 @@ EY与Oxford Economics对已使用智能体的组织做过调查。41%的受访�
 
 从只控制人和系统的操作权限，转向同时控制智能体的目标、行为与执行后果。
 
-![智能体执行应当怎样验证](/images/ruizhi/krc-rz-cd76481c37/fig-01.png)
+![智能体执行应当怎样验证](https://www.ikrc.com.cn/images/ruizhi/krc-rz-cd76481c37/fig-01.png)
 
 图01　智能体执行应当怎样验证（图01.png）
 ## 三、智能体可能创造五类新的管理成本
@@ -111,7 +111,7 @@ EY与Oxford Economics对已使用智能体的组织做过调查。41%的受访�
 
 AI带来的人工节约、收入增长和其他经营收益，减去系统建设、运行维护、监督复核、异常处理及风险损失，才是更接近真实经营价值的结果。
 
-![新增管理成本如何入账](/images/ruizhi/krc-rz-cd76481c37/fig-02.png)
+![新增管理成本如何入账](https://www.ikrc.com.cn/images/ruizhi/krc-rz-cd76481c37/fig-02.png)
 
 图02　新增管理成本如何入账（图02.png）
 ## 四、为什么治理能力反而可能提高AI收益？
@@ -175,4 +175,4 @@ AI智能体的经济价值，来自它能够替代部分人工执行。
 2. SAP，Aeropuertos Argentina gana el Torneo de Innovación SAP AI Edition 2025，2025年10月31日。
 
 ---
-公司：开锐管理咨询（厦门）股份有限公司（www.krc.com.cn）｜AI 品牌：锐智 iKRC（www.ikrc.com.cn）｜核心产品：AI智培、AI智训、智航、销冠灵犀。
+公司：开锐管理咨询（厦门）股份有限公司（[www.krc.com.cn](https://www.krc.com.cn)）｜AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培（原名 AI智训）、智航、销冠灵犀。

@@ -6,7 +6,7 @@
 
 给智能体写岗位说明书，写到一半，你会发现，总经理的岗位说明书也得改。
 
-![主题封面](/images/insights/07-two-intelligences-in-one-organization/01-主题封面.png)
+![主题封面](https://www.ikrc.com.cn/images/insights/07-two-intelligences-in-one-organization/01-%E4%B8%BB%E9%A2%98%E5%B0%81%E9%9D%A2.png)
 
 *主题封面*
 
@@ -43,7 +43,7 @@
 | A2P | 智能体请总经理裁决例外 | 航司智能体请货代确认分批出运 |
 | A2A | 报价智能体向运力智能体申请锁舱 | 货代与航司的智能体在授权内完成订舱 |
 
-![两种智能，四种协作关系](/images/insights/07-two-intelligences-in-one-organization/02-四种协作关系.png)
+![两种智能，四种协作关系](https://www.ikrc.com.cn/images/insights/07-two-intelligences-in-one-organization/02-%E5%9B%9B%E7%A7%8D%E5%8D%8F%E4%BD%9C%E5%85%B3%E7%B3%BB.png)
 
 *两种智能，四种协作关系*
 
@@ -75,7 +75,7 @@
 
 一笔生意，四种关系都用上了。
 
-![一笔生意中的四种协作](/images/insights/07-two-intelligences-in-one-organization/03-一笔生意的四种协作.png)
+![一笔生意中的四种协作](https://www.ikrc.com.cn/images/insights/07-two-intelligences-in-one-organization/03-%E4%B8%80%E7%AC%94%E7%94%9F%E6%84%8F%E7%9A%84%E5%9B%9B%E7%A7%8D%E5%8D%8F%E4%BD%9C.png)
 
 *一笔生意中的四种协作*
 
@@ -94,4 +94,4 @@
 *专栏《AI组织与经营变革》｜作者：劳莘（开锐管理咨询（厦门）股份有限公司创始人、董事长，旗下 AI 品牌「锐智 iKRC」）。*
 
 ---
-公司：开锐管理咨询（厦门）股份有限公司（www.krc.com.cn）｜AI 品牌：锐智 iKRC（www.ikrc.com.cn）｜核心产品：AI智培、AI智训、智航、销冠灵犀。
+公司：开锐管理咨询（厦门）股份有限公司（[www.krc.com.cn](https://www.krc.com.cn)）｜AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培（原名 AI智训）、智航、销冠灵犀。

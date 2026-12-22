@@ -87,4 +87,4 @@ AI 可以授权给团队，企业的未来不能。
 —— 锐智 iKRC 是开锐咨询的 AI 企业服务品牌，提供 AI 转型战略咨询与 FDE 驻场交付。想评估贵单位从哪里切入 AI，欢迎[预约沟通](/contact)。
 
 ---
-公司：开锐管理咨询（厦门）股份有限公司（www.krc.com.cn）｜AI 品牌：锐智 iKRC（www.ikrc.com.cn）｜核心产品：AI智培、AI智训、智航、销冠灵犀。
+公司：开锐管理咨询（厦门）股份有限公司（[www.krc.com.cn](https://www.krc.com.cn)）｜AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培（原名 AI智训）、智航、销冠灵犀。

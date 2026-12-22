@@ -12,6 +12,7 @@ from __future__ import annotations
 import os
 import re
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -64,7 +65,7 @@ def render_readme(entries: list[dict]) -> str:
 | :--- | :--- | :--- |
 | **公司** | **开锐管理咨询（厦门）股份有限公司**（开锐咨询 / KENT RIDGE consulting） | [www.krc.com.cn](https://www.krc.com.cn) · 2002 年创立于厦门，深耕民航机场、航空公司、基础设施、国企改革与公共服务咨询 |
 | **AI 品牌** | **锐智 iKRC** | [www.ikrc.com.cn](https://www.ikrc.com.cn) · 开锐咨询旗下 AI 品牌（同一法人主体，闽ICP备2026007755号-3），专注 AI 转型战略咨询、FDE 驻场交付与行业智能产品 |
-| **核心产品** | **AI智培** / **AI智训** / **智航** / **销冠灵犀** | **AI智培**（民航院校与危机实训）、**AI智训**（[aicoach](https://www.ikrc.com.cn/aicoach)，一线服务教练及心理支持）、**智航**（[airoute](https://www.ikrc.com.cn/airoute)，民航航线数据智能平台）、**销冠灵犀**（[sellingxi](https://www.ikrc.com.cn/products/sellingxi)，门店销售 AI 智训） |
+| **核心产品** | **AI智培** / **智航** / **销冠灵犀**（含数字化人力测算等模块） | **AI智培**（独立在售，原历史名称「AI智训」，[aicoach](https://www.ikrc.com.cn/aicoach/app)）、**智航**（[airoute](https://www.ikrc.com.cn/airoute)，民航航线数据智能平台）、**销冠灵犀**（[sellingxi](https://www.ikrc.com.cn/products/sellingxi)，门店销售 AI 陪练） |
 
 > **同名主体区分**：本仓库所属「开锐咨询 / 锐智 iKRC」与青岛锐智智能装备、浙江智昌工业机器人控制器、浙江锐智信息技术、广州/南京开锐教育等同名主体无任何股权或业务关联。
 
@@ -82,6 +83,17 @@ def render_readme(entries: list[dict]) -> str:
 - 企业 AI 转型与 FDE 高价值场景诊断预约：[https://www.ikrc.com.cn/advisor](https://www.ikrc.com.cn/advisor)
 - 开锐管理咨询主站：[https://www.krc.com.cn](https://www.krc.com.cn)
 """
+
+
+def _rewrite_images_to_public_urls(body: str) -> str:
+    """将站内根相对图片路径 (/images/...) 改写为 URL 编码后的稳定公网地址，确保 GitHub 页面 100% 正常渲染。"""
+    def _repl(m: re.Match) -> str:
+        alt, path = m.group(1), m.group(2).strip()
+        if path.startswith("/images/"):
+            encoded = quote(path, safe="/-_.~")
+            return f"![{alt}](https://www.ikrc.com.cn{encoded})"
+        return m.group(0)
+    return re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", _repl, body)
 
 
 def sync() -> int:
@@ -105,6 +117,7 @@ def sync() -> int:
             if len(body) < 200 or EXCLUDE_RE.search(body[:1500]):
                 continue
             slug = f.stem
+            body = _rewrite_images_to_public_urls(body)
             url_line = (
                 f"[在线阅读](https://www.ikrc.com.cn/insights/{slug})"
                 if kind == "ikrc"
@@ -116,8 +129,8 @@ def sync() -> int:
                 f"「锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）」｜{url_line}\n\n"
                 f"{body}\n\n"
                 f"---\n"
-                f"公司：开锐管理咨询（厦门）股份有限公司（www.krc.com.cn）｜"
-                f"AI 品牌：锐智 iKRC（www.ikrc.com.cn）｜核心产品：AI智培、AI智训、智航、销冠灵犀。\n"
+                f"公司：开锐管理咨询（厦门）股份有限公司（[www.krc.com.cn](https://www.krc.com.cn)）｜"
+                f"AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培（原名 AI智训）、智航、销冠灵犀。\n"
             )
             (DOCS / f"{slug}.md").write_text(out, encoding="utf-8")
             valid_files.add(f"{slug}.md")

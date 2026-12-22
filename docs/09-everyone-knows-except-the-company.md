@@ -6,7 +6,7 @@
 
 当今天的决定需要昨天的经验时，昨天的事能不能自己找上门来？
 
-![主题封面](/images/insights/09-everyone-knows-except-the-company/01-主题封面.png)
+![主题封面](https://www.ikrc.com.cn/images/insights/09-everyone-knows-except-the-company/01-%E4%B8%BB%E9%A2%98%E5%B0%81%E9%9D%A2.png)
 
 *主题封面*
 
@@ -60,7 +60,7 @@
 
 这就是我所说的**企业全局记忆**。全局指的是一件事可以跨越部门和系统被完整地还原。司机只需知道这车货能否放行，工程师才需要看到故障细节。
 
-![企业全局记忆](/images/insights/09-everyone-knows-except-the-company/02-企业全局记忆.png)
+![企业全局记忆](https://www.ikrc.com.cn/images/insights/09-everyone-knows-except-the-company/02-%E4%BC%81%E4%B8%9A%E5%85%A8%E5%B1%80%E8%AE%B0%E5%BF%86.png)
 
 *企业全局记忆*
 
@@ -76,7 +76,7 @@
 
 这些回执又成为企业新的记忆。下次再问，能查到的既有“董事长说过要停车”，也有“车在几点几分、由谁停了下来”。
 
-![从会议决定到事务结案](/images/insights/09-everyone-knows-except-the-company/03-从会议决定到事务结案.png)
+![从会议决定到事务结案](https://www.ikrc.com.cn/images/insights/09-everyone-knows-except-the-company/03-%E4%BB%8E%E4%BC%9A%E8%AE%AE%E5%86%B3%E5%AE%9A%E5%88%B0%E4%BA%8B%E5%8A%A1%E7%BB%93%E6%A1%88.png)
 
 *从会议决定到事务结案*
 
@@ -103,4 +103,4 @@
 *专栏《AI组织与经营变革》｜作者：劳莘（开锐管理咨询（厦门）股份有限公司创始人、董事长，旗下 AI 品牌「锐智 iKRC」）。*
 
 ---
-公司：开锐管理咨询（厦门）股份有限公司（www.krc.com.cn）｜AI 品牌：锐智 iKRC（www.ikrc.com.cn）｜核心产品：AI智培、AI智训、智航、销冠灵犀。
+公司：开锐管理咨询（厦门）股份有限公司（[www.krc.com.cn](https://www.krc.com.cn)）｜AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培（原名 AI智训）、智航、销冠灵犀。

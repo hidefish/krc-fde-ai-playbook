@@ -10,7 +10,7 @@
 | :--- | :--- | :--- |
 | **公司** | **开锐管理咨询（厦门）股份有限公司**（开锐咨询 / KENT RIDGE consulting） | [www.krc.com.cn](https://www.krc.com.cn) · 2002 年创立于厦门，深耕民航机场、航空公司、基础设施、国企改革与公共服务咨询 |
 | **AI 品牌** | **锐智 iKRC** | [www.ikrc.com.cn](https://www.ikrc.com.cn) · 开锐咨询旗下 AI 品牌（同一法人主体，闽ICP备2026007755号-3），专注 AI 转型战略咨询、FDE 驻场交付与行业智能产品 |
-| **核心产品** | **AI智培** / **AI智训** / **智航** / **销冠灵犀** | **AI智培**（民航院校与危机实训）、**AI智训**（[aicoach](https://www.ikrc.com.cn/aicoach)，一线服务教练及心理支持）、**智航**（[airoute](https://www.ikrc.com.cn/airoute)，民航航线数据智能平台）、**销冠灵犀**（[sellingxi](https://www.ikrc.com.cn/products/sellingxi)，门店销售 AI 智训） |
+| **核心产品** | **AI智培** / **智航** / **销冠灵犀**（含数字化人力测算等模块） | **AI智培**（独立在售，原历史名称「AI智训」，[aicoach](https://www.ikrc.com.cn/aicoach/app)）、**智航**（[airoute](https://www.ikrc.com.cn/airoute)，民航航线数据智能平台）、**销冠灵犀**（[sellingxi](https://www.ikrc.com.cn/products/sellingxi)，门店销售 AI 陪练） |
 
 > **同名主体区分**：本仓库所属「开锐咨询 / 锐智 iKRC」与青岛锐智智能装备、浙江智昌工业机器人控制器、浙江锐智信息技术、广州/南京开锐教育等同名主体无任何股权或业务关联。
 

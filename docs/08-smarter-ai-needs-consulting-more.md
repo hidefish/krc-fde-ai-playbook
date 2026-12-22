@@ -6,7 +6,7 @@
 
 顾问走了以后，企业还能不能靠第 47 页的那条建议继续赚钱？
 
-![主题封面](/images/insights/08-smarter-ai-needs-consulting-more/01-主题封面.png)
+![主题封面](https://www.ikrc.com.cn/images/insights/08-smarter-ai-needs-consulting-more/01-%E4%B8%BB%E9%A2%98%E5%B0%81%E9%9D%A2.png)
 
 *主题封面*
 
@@ -44,7 +44,7 @@
 
 一家店拒绝一次调货，损失不过是一双鞋的差价。假如 AI 每天在几百家店之间发现几千次机会，公司就得每天解决几千次同样的利益冲突。
 
-![跨店调货的经营与利益冲突](/images/insights/08-smarter-ai-needs-consulting-more/02-跨店调货的利益冲突.png)
+![跨店调货的经营与利益冲突](https://www.ikrc.com.cn/images/insights/08-smarter-ai-needs-consulting-more/02-%E8%B7%A8%E5%BA%97%E8%B0%83%E8%B4%A7%E7%9A%84%E5%88%A9%E7%9B%8A%E5%86%B2%E7%AA%81.png)
 
 *跨店调货的经营与利益冲突*
 
@@ -84,7 +84,7 @@
 
 **咨询成果 → 智能资产 → 人机协同机制 → 智能组织**
 
-![从咨询成果到智能组织](/images/insights/08-smarter-ai-needs-consulting-more/03-咨询成果到智能组织.png)
+![从咨询成果到智能组织](https://www.ikrc.com.cn/images/insights/08-smarter-ai-needs-consulting-more/03-%E5%92%A8%E8%AF%A2%E6%88%90%E6%9E%9C%E5%88%B0%E6%99%BA%E8%83%BD%E7%BB%84%E7%BB%87.png)
 
 *从咨询成果到智能组织*
 
@@ -109,4 +109,4 @@ AI 越聪明，替客户写第 47 页的生意就越难做。与此同时，原�
 *专栏《AI组织与经营变革》｜作者：劳莘（开锐管理咨询（厦门）股份有限公司创始人、董事长，旗下 AI 品牌「锐智 iKRC」）。*
 
 ---
-公司：开锐管理咨询（厦门）股份有限公司（www.krc.com.cn）｜AI 品牌：锐智 iKRC（www.ikrc.com.cn）｜核心产品：AI智培、AI智训、智航、销冠灵犀。
+公司：开锐管理咨询（厦门）股份有限公司（[www.krc.com.cn](https://www.krc.com.cn)）｜AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培（原名 AI智训）、智航、销冠灵犀。

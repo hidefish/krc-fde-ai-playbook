@@ -72,7 +72,7 @@ AI可以辅助这些判断，但判断结果仍然需要适当的专业责任主
 
 未来决定部门规模的，可能越来越不是事务数量，而是不可转移的专业判断与经营责任。
 
-![任务、岗位与责任如何拆开](/images/ruizhi/krc-rz-76f8c325cd/fig-01.png)
+![任务、岗位与责任如何拆开](https://www.ikrc.com.cn/images/ruizhi/krc-rz-76f8c325cd/fig-01.png)
 
 图01　任务、岗位与责任如何拆开（图01.png）
 ## 三、先识别任务，再调整岗位
@@ -131,7 +131,7 @@ AI不会让制衡原则失效。
 
 为了可靠地完成某项经营责任，企业应该配置什么样的人、智能系统和管理机制？
 
-![AI原生定岗定编](/images/ruizhi/krc-rz-76f8c325cd/fig-02.png)
+![AI原生定岗定编](https://www.ikrc.com.cn/images/ruizhi/krc-rz-76f8c325cd/fig-02.png)
 
 图02　AI原生定岗定编（图02.png）
 ## 结语
@@ -153,4 +153,4 @@ AI原生组织的目标，不是让部门人数越少越好。
 1. 国投财务公司，《国投财务业财一体智能核算落地》，中国财务公司协会，2026年12月3日。
 
 ---
-公司：开锐管理咨询（厦门）股份有限公司（www.krc.com.cn）｜AI 品牌：锐智 iKRC（www.ikrc.com.cn）｜核心产品：AI智培、AI智训、智航、销冠灵犀。
+公司：开锐管理咨询（厦门）股份有限公司（[www.krc.com.cn](https://www.krc.com.cn)）｜AI 品牌：锐智 iKRC（[www.ikrc.com.cn](https://www.ikrc.com.cn)）｜核心产品：AI智培（原名 AI智训）、智航、销冠灵犀。
