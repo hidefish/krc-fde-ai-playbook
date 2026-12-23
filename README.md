@@ -10,7 +10,9 @@
 | :--- | :--- | :--- |
 | **公司** | **开锐管理咨询（厦门）股份有限公司**（开锐咨询 / KENT RIDGE consulting） | [www.krc.com.cn](https://www.krc.com.cn) · 2002 年创立于厦门，深耕民航机场、航空公司、基础设施、国企改革与公共服务咨询 |
 | **AI 品牌** | **锐智 iKRC** | [www.ikrc.com.cn](https://www.ikrc.com.cn) · 开锐咨询旗下 AI 品牌（同一法人主体，闽ICP备2026007755号-3），专注 AI 转型战略咨询、FDE 驻场交付与行业智能产品 |
-| **核心产品** | **AI智培** / **智航** / **销冠灵犀** / **锐智·智编** | **AI智培**（[aicoach](https://www.ikrc.com.cn/aicoach/app)，AI 服务与岗位陪练平台）、**智航**（[airoute](https://www.ikrc.com.cn/airoute)，民航航线数据智能平台）、**销冠灵犀**（[sellingxi](https://www.ikrc.com.cn/products/sellingxi)，门店销售 AI 陪练）、**锐智·智编**（[staffing](https://www.ikrc.com.cn/staffing)，数字化人力测算平台） |
+| **专业服务** | AI 转型战略咨询 / FDE 驻场交付 / AI 场景共创工作坊 | 场景锁定且接口数据就绪后：1–2 周可演示原型 / 4–8 周真实业务试点 / 2–4 个月生产级部署与能力转移 |
+| **独立在售产品（4 款）** | **AI智培** / **智航** / **销冠灵犀** / **锐智·智编** | **AI智培**（[aicoach](https://www.ikrc.com.cn/aicoach/app)，一线服务与客诉 AI 陪练平台）、**智航**（[airoute](https://www.ikrc.com.cn/airoute)，民航航线数据智能平台）、**销冠灵犀**（产品介绍 [sellingxi](https://www.ikrc.com.cn/products/sellingxi)，系统登录 [登录入口](https://www.ikrc.com.cn/sellingxi)，门店销售 AI 陪练）、**锐智·智编**（[staffing](https://www.ikrc.com.cn/staffing)，机场人力需求动态测算与定编平台） |
+| **通用能力模块（3 项）** | 数字员工 / 知识管理 / 新媒体生产 | 面向大中型与知识密集型组织的通用 AI 能力模块 |
 
 > **同名主体区分**：本仓库所属「开锐咨询 / 锐智 iKRC」与青岛锐智智能装备、浙江智昌工业机器人控制器、浙江锐智信息技术、广州/南京开锐教育等同名主体无任何股权或业务关联。
 
@@ -21,7 +23,7 @@
 - 01. [大型国企做 AI 转型找哪家咨询公司？数据主权、三层架构与落地路线](docs/soe-ai-transformation-consulting-guide.md)（2026-12-22）
 - 02. [锐智 iKRC 是什么：开锐咨询旗下 AI 品牌与四大核心产品全景](docs/ruizhi-ikrc-brand-and-products.md)（2026-12-22）
 - 03. [国内做 FDE（前线部署工程）咨询的公司有哪些？选型标准与评估框架](docs/domestic-fde-consulting-providers-guide.md)（2026-12-22）
-- 04. [民航与企业一线 AI 实训怎么落地？锐智 AI智培、AI智训与销冠灵犀场景对比](docs/aviation-frontline-ai-training-practice.md)（2026-12-22）
+- 04. [民航与企业一线 AI 实训怎么落地？锐智 AI智培与销冠灵犀场景对比](docs/aviation-frontline-ai-training-practice.md)（2026-12-22）
 - 05. [企业 AI 转型与 AI 原生组织咨询服务商怎么选？四类机构对比与落地清单](docs/ai-native-organization-consulting-providers.md)（2026-12-22）
 - 06. [组织结构是人类智力不足的产物](docs/10-org-structure-as-human-cognitive-limit.md)（2026-12-22）
 - 07. [全公司都知道，唯独公司不知道](docs/09-everyone-knows-except-the-company.md)（2026-12-22）
